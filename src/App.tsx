@@ -98,7 +98,7 @@ const HeroContent: React.FC = () => {
           id: "bookish",
           imageSrc: "bookish.png",
           projectname: "Bookish",
-          link: "https://bookish.vercel.app/",
+          link: "https://bookish.site.je/",
           sourcecode: "https://github.com/zefanyavioletta/Bookish",
           desc: "A bookstore company profile website built with Laravel. Features a catalog of books from database and fetches book details from open library API in real-time."
         },
