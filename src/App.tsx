@@ -19,11 +19,9 @@ const Navigation: React.FC = () => {
 
 const Footer: React.FC = () => {
     return (
-        <footer className="relative w-full py-12 mt-20 border-t border-white/10 bg-black/20 backdrop-blur-sm">
+        <footer className="relative w-full py-12 mt-20 bg-black/20">
             <div className="max-w-6xl mx-auto px-6 flex flex-col items-center gap-6">
                 
-                {/* Gradient Line Decor */}
-                <div className="w-24 h-1 bg-linear-to-r from-[#79e0e0] via-[#987ed0] to-[#e8f47e] rounded-full" />
 
                 <div className="flex flex-col items-center gap-2">
                     <h3 className="array text-3xl md:text-4xl text-transparent bg-clip-text bg-linear-to-r from-[#987ed0] to-[#e8f47e]">
