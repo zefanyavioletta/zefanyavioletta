@@ -117,7 +117,7 @@ const HeroContent: React.FC = () => {
           id: "foodsecurityml",
           imageSrc: "foodsecurity.png",
           projectname: "National Food Demand Forecasting System Using PatchTST Transformer",
-          link: "https://violetsareblue97.github.io/indonesia-food-security-forecasting/",
+          link: "https://zefanyavioletta.github.io/indonesia-food-security-forecasting/",
           sourcecode: "https://github.com/violetsareblue97/indonesia-food-security-forecasting",
           desc: "Built a PatchTST-based forecasting system that predicts Indonesia's national food consumption across 34 provinces and multiple commodities for 2026, achieving 87.34% R² accuracy."
         }
