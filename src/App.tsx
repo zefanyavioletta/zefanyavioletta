@@ -27,15 +27,12 @@ const Footer: React.FC = () => {
                     <h3 className="array text-3xl md:text-4xl text-transparent bg-clip-text bg-linear-to-r from-[#987ed0] to-[#e8f47e]">
                         Thank you for visiting!
                     </h3>
-                    <p className="khand text-white/40 text-sm tracking-widest uppercase">
-                        © 2026 - Built by Zefanya Violetta
-                    </p>
                 </div>
 
                 {/* Quick Links for Mobile Accessibility */}
                 <div className="khand flex gap-6 text-xs uppercase tracking-wider text-white/60">
                     <a href="#" className="hover:text-[#e8f47e] transition-colors">Back to top</a>
-                    <a href="https://github.com/violetsareblue97" target="_blank" className="hover:text-[#e8f47e] transition-colors">GitHub</a>
+                    <a href="https://github.com/zefanyavioletta" target="_blank" className="hover:text-[#e8f47e] transition-colors">GitHub</a>
                 </div>
             </div>
         </footer>
