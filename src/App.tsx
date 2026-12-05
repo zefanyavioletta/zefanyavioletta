@@ -68,11 +68,6 @@ const HeroContent: React.FC = () => {
                     ><img src="github.png" alt="GitHub" className="w-6 h-6 mr-3"/>GitHub
                     </a>
 
-                    {/* Resume*/}
-                    <a href="/ZEFANYA-VIOLETTA-ROSINTA-SITORUS.pdf" download className=" px-6 py-3 bg-[#e8f47e] text-black rounded-full font-bold hover:opacity-90 transition-all gap-2">
-                        Download My Resume
-                    </a>
-
                     {/* Contact Me */}
                     <a href="mailto:zefanyavioletta97@gmail.com" className="px-6 py-3 border border-[#e8f47e] text-[#e8f47e] rounded-full font-bold hover:bg-[#e8f47e] hover:text-black transition-all">
                         Contact Me
