@@ -5,24 +5,24 @@ import { motion, useScroll, useTransform } from "framer-motion";
 // Skill groups
 const STACK = [
   {
-    category: "Web & Frontend",
+    category: "Web Development",
     color: "#e8f47e",
-    skills: ["React", "TypeScript", "Next.js", "JavaScript", "Tailwind CSS", "Figma"],
+    skills: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Laravel"],
   },
   {
-    category: "Machine Learning & AI",
+    category: "Machine Learning",
     color: "#987ed0",
     skills: ["Python", "Scikit-learn", "Pytorch"],
   },
   {
     category: "Data & Backend",
     color: "#79e0e0",
-    skills: ["SQL", "MySQL", "Supabase"],
+    skills: ["MySQL"],
   },
   {
-    category: "Deployment & Tools",
+    category: "Deployment & Other Tools",
     color: "#f47e7e",
-    skills: ["Streamlit", "Vercel", "Git", "GitHub"],
+    skills: ["Streamlit", "Figma", "Vercel", "Git", "GitHub"],
   }
 ];
 
@@ -40,7 +40,7 @@ const sections = [
         </p>
         <p className="khand text-lg leading-relaxed text-white/50">
           My approach is defined by building functional, end-to-end projects.
-          I'm a problem-solver who enjoys the full lifecycle of a project, from debugging conflicts, to deploying accessible applications.
+          I'm a problem-solver who enjoys the full lifecycle of a project
         </p>
       </div>
     ),
@@ -80,18 +80,15 @@ const sections = [
         <div id="contacts" className="flex flex-wrap gap-3 pt-2">
           <a 
             href="mailto:zefanyavioletta97@gmail.com?subject=Inquiry from Portfolio&body=Hi Zefanya, I would like to discuss..." 
-            className="khand flex items-center gap-2 px-6 py-3 rounded-full bg-[#e8f47e] text-black font-bold text-sm hover:opacity-90 transition-all hover:-translate-y-0.5"
+            className="khand flex items-center gap-2 px-6 py-3 rounded-full border border-[#987ed0] text-[#987ed0] font-bold text-sm hover:bg-[#987ed0] hover:text-black transition-all hover:-translate-y-0.5"
           >
             Email Me
           </a>
           <a href="https://linkedin.com/in/zefanyavioletta/" target="_blank" rel="noopener noreferrer" className="khand flex items-center gap-2 px-6 py-3 rounded-full border border-[#987ed0] text-[#987ed0] font-bold text-sm hover:bg-[#987ed0] hover:text-black transition-all hover:-translate-y-0.5">
             LinkedIn
           </a>
-          <a href="https://github.com/violetsareblue97" target="_blank" rel="noopener noreferrer" className="khand flex items-center gap-2 px-6 py-3 rounded-full border border-white/20 text-white/50 font-bold text-sm hover:border-white/50 hover:text-white transition-all hover:-translate-y-0.5">
+          <a href="https://github.com/zefanyavioletta" target="_blank" rel="noopener noreferrer" className="khand flex items-center gap-2 px-6 py-3 rounded-full border border-[#987ed0] text-[#987ed0] font-bold text-sm hover:bg-[#987ed0] hover:text-black transition-all hover:-translate-y-0.5">
             GitHub
-          </a>
-          <a href="/ZEFANYA-VIOLETTA-VIOLETTA-ROSINTA.pdf" download className="khand flex items-center gap-2 px-6 py-3 rounded-full border border-white/20 text-white/50 font-bold text-sm hover:border-white/50 hover:text-white transition-all hover:-translate-y-0.5">
-            Resume ↓
           </a>
         </div>
       </div>
